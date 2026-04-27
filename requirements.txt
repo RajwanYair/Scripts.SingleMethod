@@ -18,7 +18,7 @@ py7zr>=0.20.0
 rarfile>=4.0
 
 # --- Media Metadata ---
-hachoir>=3.2.0
+hachoir>=3.3.0
 mutagen>=1.47.0
 
 # --- Ebook Processing ---
