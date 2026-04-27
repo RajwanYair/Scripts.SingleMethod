@@ -16,7 +16,7 @@ mypy>=1.8.0
 types-tqdm
 
 # --- Linting & Formatting ---
-ruff>=0.3.0
+ruff>=0.15.12
 bandit>=1.7.0
 
 # --- Documentation ---
