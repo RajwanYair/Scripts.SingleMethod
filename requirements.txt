@@ -5,7 +5,7 @@
 
 # --- CLI & Output ---
 click>=8.1.0
-rich>=13.0.0
+rich>=15.0.0
 
 # --- Configuration & Validation ---
 pydantic>=2.0.0
