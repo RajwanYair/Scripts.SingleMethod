@@ -33,7 +33,7 @@ pyzipper>=0.3.6
 rapidfuzz>=3.0.0
 
 # --- Progress Bars ---
-tqdm>=4.65.0
+tqdm>=4.67.3
 
 # --- Fast Hashing ---
 blake3>=0.3.0
